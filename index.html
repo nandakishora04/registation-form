@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: #38b9dd;
+        justify-content: center;
+        align-items: center;
+      }
+      fieldset {
+        background-color: rgb(255, 255, 255);
+        border-radius: 15px;
+        width: 350px;
+        align-items: center;
+        align-content: center;
+      }
+
+      form {
+        width: 600px;
+      }
+      legend {
+        background-color: rgb(4, 8, 4);
+        color: aliceblue;
+        border-radius: 15px;
+        height: 40px;
+        width: 500px;
+        justify-content: center;
+      }
+      button {
+        width: 30%;
+        background-color: #2a2f2a;
+        color: white;
+        border: none;
+        padding: 2px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      input {
+        width: 60%;
+        background-color: #fcfffc;
+        height: 20px;
+        padding: 2px;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <center>
+      <form
+        action="https://chatgpt.com/c/68fd1a6e-bf64-8322-8e1a-f70c471a0feb"
+        method="post"
+      >
+        <fieldset>
+          <legend>RIGISTERATION FORM</legend>
+          <br />
+
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="USERNAME"
+            required
+          />
+          <br /><br />
+          <input
+            type="text"
+            id="password"
+            name="PASSWORD"
+            placeholder="PASSWORD"
+            required
+          />
+          <br /><br />
+          <input type="email" id="email" placeholder="EMAIL" required />
+          <br /><br />
+          <button>SIGNUP</button>
+          <button>CANCLE</button>
+          <br /><br />
+          <!-- <a href="">already have an acc ?</a> -->
+        </fieldset>
+      </form>
+    </center>
+  </body>
+</html>
